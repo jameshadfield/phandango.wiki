@@ -1,5 +1,3 @@
-# Data formats
-
 1. <a href="#trees">Trees</a>
 1. <a href="#netadata">Metadata</a>
 1. <a href="#annotations">Genome Annotations</a>
@@ -67,7 +65,7 @@ Essential fields:
 * The *taxa* field is a list of whitespace separated taxon names which must match taxa in the tree in order to be displayed.
 
 #### [BRAT NextGen](http://www.helsinki.fi/bsg/software/BRAT-NextGen/)
-A tab seperated txt file (i.e. ending in *.txt*) - this has a default file name like *\*\_segments\_tabular.txt* ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/PMEN1_recombination/pmen1_segments_tabular.txt)).
+A tab seperated txt file (i.e. ending in *.txt*) - this has a default file name like *segments\_tabular.txt* ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/PMEN1_recombination/pmen1_segments_tabular.txt)).
 
 Format:
 
