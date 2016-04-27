@@ -4,12 +4,20 @@ Data formats in bioinformatics can be problematic so I have tried to make this d
 
 All of the raw files which you can use as the online examples are available [here](https://github.com/jameshadfield/phandangoExampleData).
 
+1. <a href="#trees">Trees</a>
+1. <a href="#netadata">Metadata</a>
+1. <a href="#annotations">Genome Annotations</a>
+1. <a href="#blocks">Genomic data (blocks)</a>
+1. <a href="#gwas">GWAS data</a>
+
+
+<a name="trees" />
 ### Phylogenies (Trees)
 Phylogenies form the backbone of the visualization as they link together all the other data. While it is possible to use phandango without them for GWAS-type graphs, all metadata, recombination blocks and pan-genome content relies on them.
 
 Trees must be in [Newick format](http://evolution.genetics.washington.edu/phylip/newicktree.html) and must end in *.tre* or *.tree*. Newick is the standard output from most tree drawing software (e.g. [RAxML](http://sco.h-its.org/exelixis/software.html)), but not all. If you need to convert your tree to a different format try using [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) but watch out - often single quotations are added around taxon names which must be manually removed! Notably Nexus files are not supported. 
 
-
+<a name="metadata" />
 ### Metadata
 Metadata is displayed to the right of the tree (so a tree must exist!) and the taxon names here must match those in the tree. Which columns are displayed can be controlled in the settings menu, and a key can be displayed by pressing *k*. 
 
@@ -26,6 +34,7 @@ Colour selection:
 * Adding on *:o* or *:c* to the end of the name (in the first row) forces the choice to be ordinal or continuous, respectively.
 * If you want multiple columns to use the same colours for the same values (e.g. so that the value *42* is the same colour in each column), then group these columns by adding an integer to the suffix - e.g. *:o1*. You can have as many groups as you like. 
 
+<a name="annotations" />
 ### Genome Annotations
 Annotations appear in the top right of the display and are nearly essential for interpreting recombination / GWAS results. They must be in [GFF3](http://gmod.org/wiki/GFF3#GFF3_Format) format and end in *.gff* or *.gff3*. Parsing GFF files is error prone so it's worth looking at an [example file](https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/gubbinsNAR/Spn23f.gff), especially the first two lines:
 ```
@@ -43,6 +52,7 @@ Display:
 * All of the semi-colon separated fields are read and displayed when you hover over a gene / region. 
 * If *colour* appears in the info field then genes are coloured similarly to Artemis. 
 
+<a name="blocks" />
 ### Genomic data (recombination blocks, pan genome output)
 Currently three different file types are parsed, but it shouldn't be hard to convert any block-like data into one of these formats. 
 
@@ -72,7 +82,7 @@ The output file *gene\_presence_absence.csv* is used and this contributes both t
 
 This CSV file is often huge and can cause browsers to crash. There is a simple python script [here](https://github.com/jameshadfield/phandango/blob/master/scripts/minimiseROARY.py) which minimises this file.
 
-
+<a name="gwas" />
 ### Scatterplots (Manhattan plots)
 
 GWAS results are in plink format, i.e. a tab deliminated file with header line similar to
