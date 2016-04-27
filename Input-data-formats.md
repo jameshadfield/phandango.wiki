@@ -1,14 +1,14 @@
 # Data formats
 
-Data formats in bioinformatics can be problematic so I have tried to make this detailed enough. While we try to identify errors upon parsing, it's not perfect. Yet. 
-
-All of the raw files which you can use as the online examples are available [here](https://github.com/jameshadfield/phandangoExampleData).
-
 1. <a href="#trees">Trees</a>
 1. <a href="#netadata">Metadata</a>
 1. <a href="#annotations">Genome Annotations</a>
 1. <a href="#blocks">Genomic data (blocks)</a>
 1. <a href="#gwas">GWAS data</a>
+
+Data formats in bioinformatics can be problematic so I have tried to make this detailed enough. While we try to identify errors upon parsing, it's not perfect. Yet. 
+
+All of the raw files which you can use as the online examples are available [here](https://github.com/jameshadfield/phandangoExampleData).
 
 
 <a name="trees" />
