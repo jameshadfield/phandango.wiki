@@ -18,7 +18,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 <a name="panels" />
 ## Panel Layout
 
-[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/panels.svg|alt=panels]]
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/panels.png|alt=panels]]
 
 <a name="tree" />
 #### Phylogenetic tree
