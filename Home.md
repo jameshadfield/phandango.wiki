@@ -105,7 +105,7 @@ Phandango is still under development - here's a list of (big) objectives for us,
 
 <a name="browser" />
 #### Browser Quirks
-Making things work consistently over different browsers and different operating systems is a bit of a nightmare. For best results we recommend using [Chrome](https://www.google.com/chrome/browser/desktop/), but we have also tested it on Firefox (versions 45+) and Safari (versions 9+). We haven't been able to test Edge, and best of luck if you're using IE.
+Making things work consistently over different browsers and different operating systems is a bit of a nightmare. For best results we recommend using [Chrome](https://www.google.com/chrome/browser/desktop/), but we have also tested it on Firefox (versions 45+), Opera (versions 36+) and Safari (versions 9+). We haven't been able to test Edge, and best of luck if you're using IE.
 * Saving a *svg* in safari will download a file called *Unknown* which you must change to *something.svg*
 
 <a name="problem" />
