@@ -29,9 +29,19 @@ The layout is designed around a phylogeny and a linearized genome, but these are
 
 <a name="tree" />
 #### Phylogenetic tree
+* You may zoom with a trackpad / mouse wheel, and by holding ctrl/cmd you can zoom the tree in the horizontal direction only. 
+* Drag the tree to move it
+* Right clicking brings up some general display options
+* Right clicking on a node allows you to redraw the subtree
+We use [phylocanvas](http://phylocanvas.org/) to display the tree, so thanks to everyone involved!
 
 <a name="metadata" />
 #### Metadata
+* Metadata appears as coloured blocks in line with the associated taxa in the tree (so a tree is essential).
+* Hovering over blocks shows you the data for each block
+* Pressing *k* toggles a key
+* In the settings menu (see link in header or press *s*) you may toggle columns on or off.
+* For help controlling the colours used see [[Input data formats]]
 
 <a name="annotation" />
 #### Genome Annotation
