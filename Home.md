@@ -53,8 +53,8 @@ We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic
 
 ##### Recombination Blocks
 Recombination regions are displayed as coloured blocks relative to the taxa involved (vertical axis) and the genomic region affected (horizontal axis). 
-* Because Gubbins provides some metadata with each block (number of SNPs e.t.c), hovering over gubbins blocks displays this.
-* Gubbins blocks are coloured red if they are *ancestral*, i.e. occured at a non-terminal node, and blue if they only affect one isolate, i.e. happened at the leaf.
+* Because Gubbins provides some metadata with each block (number of SNPs e.t.c), hovering over Gubbins blocks displays this.
+* Gubbins blocks are coloured red if they are *ancestral*, i.e. occurred at a non-terminal node, and blue if they only affect one isolate, i.e. happened at the leaf.
 * BRAT NextGen provides the *homeCluster* information with blocks which can be used to infer which part of the tree was the donor. These are indicated as a column of metadata and contribute the colour of the blocks.
 * If Gubbins and BratNextGen data are loaded, as in the PMEN1 example, you may toggle between the different datasets via the settings menu of the key shortcuts *z*, *x*, *c* and *v*, as shown in the following gif. This toggles between Gubbins (*z*); Gubbins Per Taxa, i.e. every event occurs at the leaf similar to BRAT NextGen (*x*); BRAT NextGen (*c*) and a merge (*v*), where Gubbins-only regions are blue, BRAT NextGen-only regions are orange and green indicates regions inferred by both algorithms. 
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/toggleBlocks.gif|alt=zxcv]]
@@ -73,7 +73,7 @@ Pan-genome content is displayed as presence / absence blocks relative to an orde
 The relative sizes of each panel may be adjusted two different ways:
 * Drag the small gray circles which are at the edge of each panel to resize in real time
 * Use the sliders in the settings menu
-* If the tree dissapears from view you may need to re-fit this by right clicking in the tree panel
+* If the tree disappears from view you may need to re-fit this by right clicking in the tree panel
 
 
 <a name="roadmap" />
@@ -87,7 +87,7 @@ Phandango is still under development - here's a list of (big) objectives for us,
 * SNP display (VCF / tab file)
 * Homoplasic SNP display
 * Searching for gene / taxa
-* Persist data via server & an obfusciated URL
+* Persist data via server & an obfuscated URL
 * Display of r/m values, bootstrap support on tree nodes
 * BEAST display
 * Tree tips coloured by selected metadata
@@ -99,14 +99,14 @@ Phandango is still under development - here's a list of (big) objectives for us,
 #### Saving as a vector image
 
 * Pressing *p* will save the data, as currently displayed, as a vector SVG file.
-* The saved filename (in most browsers) is *Phandango.svg*, however in Safari this is downloaded as *Untitled* which must be manually renamed to *.svg*.
+* The saved filename (in most browsers) is *Phandango.svg*, however in Safari this is downloaded as *Untitled* which can be manually renamed to *.svg*.
 * SVG files can be opened in a browser or image editing program such as Illustrator or [Inkscape](https://inkscape.org/en/)
-* [imagemagick](http://www.imagemagick.org/script/index.php) can be used to convert between SVG and PDF / PNG formats. 
+* [Imagemagick](http://www.imagemagick.org/script/index.php) can be used to convert between SVG and other formats such as PDF or PNG. 
 
 <a name="browser" />
 #### Browser Quirks
 Making things work consistently over different browsers and different operating systems is a bit of a nightmare. For best results we recommend using [Chrome](https://www.google.com/chrome/browser/desktop/), but we have also tested it on Firefox (versions 45+), Opera (versions 36+) and Safari (versions 9+). We haven't been able to test Edge, and best of luck if you're using IE.
-* Saving a *svg* in safari will download a file called *Unknown* which you must change to *something.svg*
+* Saving a *svg* in safari will download a file called *Unknown* which you will probably want to change to *.svg*
 
 <a name="problem" />
 #### My data didn't display!?!
@@ -126,9 +126,9 @@ Damn. Please let us know via [email](mailto:jh22@sanger.ac.uk) or file an [issue
 
 <a name="contact" />
 ## Contact
-Phandango was designed and build by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](mailto:sh16@sanger.ac.uk) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
+Phandango was designed and buit by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](mailto:sh16@sanger.ac.uk) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
 
-Many thanks to [The Centre for Genomic Pathogen Surveillance (CGPS)](http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) especially Richard Goater.
+Many thanks to [The Centre for Genomic Pathogen Surveillance (CGPS)](http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) especially Richard Goater for help and advice.
 
 Phandango makes use of:
 * [Phylocanvas](http://phylocanvas.org/)
