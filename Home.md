@@ -1,10 +1,49 @@
-Phandango is a fully interactive tool to allow visualisation of a phylogenetic tree, associated metadata and genomic information such as recombination blocks or pan-genome content. Additionally it allows visualisation of plot files such as GWAS or seer.
+Phandango is a fully interactive tool to allow visualisation of a phylogenetic tree, associated metadata and genomic information such as recombination blocks, pan-genome contents or GWAS results. It's an interactive web app, so you just open [this page](https://jameshadfield.github.io/phandango) and drag your data files onto the browser, or load any of the examples available on the page. [[Input data formats]] details which files are accepted. 
 
-Phandango runs entirely on the client (i.e. your computer) so none of your results are sent to any servers.
+1. <a href="#panels">Panel Layout</a>
+  1. <a href="#tree">Phylogeny</a>
+  1. <a href="#what">Metadata</a>
+  1. <a href="#what">Genome Annotation</a>
+  1. <a href="#what">Recombination Blocks / Pan genome blocks</a>
+  1. <a href="#what">Recombination line graph</a>
+  1. <a href="#what">GWAS results</a>
+1. <a href="#roadmap">Roadmap</a>
+1. <a href="#faq">F.A.Q.</a>
+  1. <a href="#svg">Saving as a vector image</a>
+  1. <a href="#what">Browser quirks</a>
+  1. <a href="#what">My data didn't display!?!</a>
+  1. <a href="#what">Is my data being uploaded to a server?</a>
 
-## Tips and Tricks
 
-#### Vector output (SVG)
+<a name="panels" />
+## Panel Layout
+
+
+
+<a name="tree" />
+#### Phylogenetic tree
+
+<a name="roadmap" />
+## Roadmap
+Phandango is still under development - here's a list of (big) objectives for us, although there is no guarantee that these will be done. As always, we welcome contributions from anyone!
+
+* Back-button support
+* Multiple plot display
+* Multiple contig support (partially implemented)
+* ClonalFrameML & fastGEAR input
+* SNP display (VCF / tab file)
+* Homoplasic SNP display
+* Searching for gene / taxa
+* Persist data via server & an obfusciated URL
+* Display of r/m values, bootstrap support on tree nodes
+* BEAST display
+* Tree tips coloured by selected metadata
+
+<a name="faq" />
+## F.A.Q.
+
+<a name="svg" />
+#### Saving as a vector image
 
 * Pressing *p* will save the data, as currently displayed, as a vector SVG file.
 * The saved filename (in most browsers) is *Phandango.svg*, however in Safari this is downloaded as *Untitled* which must be manually renamed to *.svg*.
