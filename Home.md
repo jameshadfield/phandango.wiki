@@ -34,7 +34,7 @@ The layout is designed around a phylogeny and a linearized genome, but these are
 * You may zoom with a trackpad / mouse wheel, and by holding ctrl/cmd you can zoom the tree in the horizontal direction only. 
 * Drag the tree to move it
 * Right clicking brings up some general display options
-* Right clicking on a node allows you to redraw the subtree
+* Right clicking on a node allows you to redraw the subtree  
 We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic Pathogen Surveillance] (http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) to display the tree, so thanks to everyone involved!
 
 <a name="metadata" />
