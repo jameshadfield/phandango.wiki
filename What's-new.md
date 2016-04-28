@@ -1,0 +1,25 @@
+## version 0.8.x
+* Firefox support!
+* better zooming on trackpads
+* better phylocanvas layout
+* About / help pages moved to github wiki
+
+## version 0.7.x
+* panels can be resized by dragging on the transparent gray circles at the edges of each panel
+* default layout now better represents loaded data
+* you can now drag + zoom on the small genome (top left)
+* more options in the settings panel
+
+## version 0.6.x
+* SVG output by pressing "p"
+* Multi-contig GFF parsing
+
+## version 0.5.x
+* Safari support
+* The type (ordinal / continuous) of metadata columns can be specified in the CSV file
+* Multiple new examples
+* BratNextGen parsing and overlay with gubbins.
+* Tree default display is much better & you can zoom horizontally by holding down cmd / ctrl)
+* Roary fragments are now displayed
+* animated logo
+* new layout
