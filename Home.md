@@ -16,7 +16,9 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
   1. <a href="#browser">Browser quirks</a>
   1. <a href="#problem">My data didn't display!?!</a>
   1. <a href="#serverClient">Is my data being uploaded to a server?</a>
-1. <a href="#contace">Contact</a>
+  1. <a href="#bug">I've found a bug!</a>
+  1. <a href="#licence">Licence</a>
+1. <a href="#contact">Contact</a>
 
 
 <a name="panels" />
@@ -114,5 +116,22 @@ Hard to diagnose! Make sure you can load one of the example datasets first, then
 #### Is my data being uploaded to a server?
 No. Phandango runs completely on your computer and your files are not sent anywhere. We use Google Analytics to track usage, that's it.
 
+<a name="bug" />
+#### I've found a bug!
+Damn. Please let us know via [email](mailto:jh22@sanger.ac.uk) or file an [issue on GitHub](https://github.com/jameshadfield/phandango/issues) with as much information as possible. 
+
+<a name="licence" />
+#### Licence
+[MIT](https://tldrlegal.com/license/mit-license#summary)
+
 <a name="contact" />
 ## Contact
+Phandango was designed and build by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](mailto:sh16@sanger.ac.uk) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
+
+Many thanks to [The Centre for Genomic Pathogen Surveillance (CGPS)](http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) especially Richard Goater.
+
+Phandango makes use of:
+* [Phylocanvas](http://phylocanvas.org/)
+* [React](https://facebook.github.io/react/)
+* [Redux](http://redux.js.org/) 
+* [canvas2svg](https://github.com/gliffy/canvas2svg)
