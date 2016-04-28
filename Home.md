@@ -18,10 +18,22 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 <a name="panels" />
 ## Panel Layout
 
-
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/panels.svg|alt=panels]]
 
 <a name="tree" />
 #### Phylogenetic tree
+
+<a name="blocks" />
+#### Genomic Data
+
+##### Recombination Blocks
+Recombination regions are displayed as coloured blocks relative to the taxa involved (vertical axis) and the genomic region affected (horizontal axis). 
+* Because Gubbins provides some metadata with each block (number of SNPs e.t.c), hovering over gubbins blocks displays this.
+* Gubbins blocks are coloured red if they are *ancestral*, i.e. occured at a non-terminal node, and blue if they only affect one isolate, i.e. happened at the leaf.
+* BRAT NextGen provides the *homeCluster* information with blocks which can be used to infer which part of the tree was the donor. These are indicated as a column of metadata and contribute the colour of the blocks.
+* If Gubbins and BratNextGen data are loaded, as in the PMEN1 example, you may toggle between the different datasets via the settings menu of the key shortcuts *z*, *x*, *c* and *v*, as shown in the following gif. This toggles between Gubbins (*z*); Gubbins Per Taxa, i.e. every event occurs at the leaf similar to BRAT NextGen (*x*); BRAT NextGen (*c*) and a merge (*v*), where Gubbins-only regions are blue, BRAT NextGen-only regions are orange and green indicates regions inferred by both algorithms. 
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/toggleBlocks.gif|alt=zxcv]]
+
 
 <a name="roadmap" />
 ## Roadmap
