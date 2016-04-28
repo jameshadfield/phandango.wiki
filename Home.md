@@ -126,7 +126,7 @@ Damn. Please let us know via [email](mailto:jh22@sanger.ac.uk) or file an [issue
 
 <a name="contact" />
 ## Contact
-Phandango was designed and buit by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](http://www.sanger.ac.uk/people/directory/harris-simon) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
+Phandango was designed and built by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](http://www.sanger.ac.uk/people/directory/harris-simon) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
 
 Many thanks to [The Centre for Genomic Pathogen Surveillance (CGPS)](http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) especially Richard Goater for help and advice.
 
