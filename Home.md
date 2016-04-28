@@ -1,3 +1,5 @@
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/logo600.png|alt=logo]]
+
 Phandango is a fully interactive tool to allow visualisation of a phylogenetic tree, associated metadata and genomic information such as recombination blocks, pan-genome contents or GWAS results. It's an interactive web app, so you just open [this page](https://jameshadfield.github.io/phandango) and drag your data files onto the browser, or load any of the examples available on the page. [[Input data formats]] details which files are accepted. 
 
 1. <a href="#panels">Panel Layout</a>
