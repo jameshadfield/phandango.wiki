@@ -1,6 +1,6 @@
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/logo600.png|alt=logo]]
 
-Phandango is a fully interactive tool to allow visualisation of a phylogenetic tree, associated metadata and genomic information such as recombination blocks, pan-genome contents or GWAS results. It's an interactive web app, so you just open [this page](https://jameshadfield.github.io/phandango) and drag your data files onto the browser, or load any of the examples available on the page. [[Input data formats]] details which files are accepted. 
+Phandango is a fully interactive tool to allow visualisation of a phylogenetic tree, associated metadata and genomic information such as recombination blocks, pan-genome contents or GWAS results. It's an interactive web app, so you just open [this page](https://jameshadfield.github.io/phandango) and drag your data files onto the browser (see  [[Input data formats]]), or load any of the examples available on the page. 
 
 1. <a href="#panels">Panel Layout</a>
   1. <a href="#tree">Phylogeny</a>
@@ -23,6 +23,9 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 ## Panel Layout
 
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/panels.png|alt=panels]]
+
+The layout is designed around a phylogeny and a linearized genome, but these are not essential! For instance, you can display just a tree with metadata, or just a genome annotation and GWAS results. The layout is designed to be flexible and display whatever data you provide, and you may resize the panels as you see fit. If you have GPS co-ordinates then you may want to take a look at [microreact](microreact.org).
+
 
 <a name="tree" />
 #### Phylogenetic tree
@@ -85,18 +88,21 @@ Phandango is still under development - here's a list of (big) objectives for us,
 
 * Pressing *p* will save the data, as currently displayed, as a vector SVG file.
 * The saved filename (in most browsers) is *Phandango.svg*, however in Safari this is downloaded as *Untitled* which must be manually renamed to *.svg*.
-* SVG files can be opened in a browser or image editing program such as Illustrator
+* SVG files can be opened in a browser or image editing program such as Illustrator or [Inkscape](https://inkscape.org/en/)
 * [imagemagick](http://www.imagemagick.org/script/index.php) can be used to convert between SVG and PDF / PNG formats. 
 
 <a name="browser" />
 #### Browser Quirks
+Making things work consistently over different browsers and different operating systems is a bit of a nightmare. For best results we recommend using [Chrome](https://www.google.com/chrome/browser/desktop/), but we have also tested it on Firefox (versions 45+) and Safari (versions 9+). We haven't been able to test Edge, and best of luck if you're using IE.
+* Saving a *svg* in safari will download a file called *Unknown* which you must change to *something.svg*
 
 <a name="problem" />
 #### My data didn't display!?!
+Hard to diagnose! Make sure you can load one of the example datasets first, then check the [[Input data formats]] page on this wiki. For very large files (especially ROARY *csv*s) you may need to use a script (see [[Input data formats]]) to minimise the file size! Don't hesitate to get in touch if you are still having problems. 
 
 <a name="serverClient" />
 #### Is my data being uploaded to a server?
-
+No. Phandango runs completely on your computer and your files are not sent anywhere. We use Google Analytics to track usage, that's it.
 
 <a name="contact" />
 ## Contact
