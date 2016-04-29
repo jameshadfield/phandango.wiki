@@ -18,7 +18,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
   1. <a href="#serverClient">Is my data being uploaded to a server?</a>
   1. <a href="#bug">I've found a bug!</a>
   1. <a href="#licence">Licence</a>
-1. <a href="#contact">Contact</a>
+1. <a href="#contact">Who's behind this?</a>
 
 
 <a name="panels" />
@@ -70,11 +70,16 @@ Pan-genome content is displayed as presence / absence blocks relative to an orde
 <a name="lineGraph" />
 #### Line graph
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/lineGraph.png|alt=lineGraph]]
+The line graph displayed when genomic block data is loaded is flexible and aims to summarise the data in the above panel. * If recombination data is displayed, then a single filled in line (A, black) is shown which summarises the recombination profile over the loaded dataset. 
+* If you highlight a node (by selecting on the tree), then a second line (A, grey) appears which shows the recombination profile for the selected subclade.
+* If both Gubbins & BRAT datasets are loaded, two lines appear (B) which show the differing recombination profiles inferred by each.
+* For pan genome analysis, the filled in line (C, blue) shows the number of isolates carrying a gene at each position. When a sub-tree is selected, a second line appears (C, grey) showing the profile for that sub-tree. By seeing where the two lines intersect you can find regions where only the subtree contains those genomic regions.
 
 <a name="gwas" />
 #### GWAS results
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/gwas.png|alt=gwas]]
-* (A) shows GWAAS results at a genome-wide level
+* If GWAS results are loaded then they replace the line graph
+* (A) shows GWAS results at a genome-wide level
 * (B) by simply zooming into the boxed region in (A) we can easily correlate these variants with a genome annotation (not shown)
 * The colour is determined by the *R^2* value.
 * This example uses the available example dataset (Chewapreecha *et al.*) which combines an investigative dataset and a replication dataset. By giving each dataset a different *R^2* value we may give each dataset a different colour. 
@@ -136,7 +141,7 @@ Damn. Please let us know via [email](mailto:jh22@sanger.ac.uk) or file an [issue
 [MIT](https://tldrlegal.com/license/mit-license#summary)
 
 <a name="contact" />
-## Contact
+## Who's behind this?
 Phandango was designed and built by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](http://www.sanger.ac.uk/people/directory/harris-simon) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
 
 Many thanks to [The Centre for Genomic Pathogen Surveillance (CGPS)](http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) especially Richard Goater for help and advice.
