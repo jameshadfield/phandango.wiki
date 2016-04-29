@@ -69,9 +69,15 @@ Pan-genome content is displayed as presence / absence blocks relative to an orde
 
 <a name="lineGraph" />
 #### Line graph
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/lineGraph.png|alt=lineGraph]]
 
 <a name="gwas" />
 #### GWAS results
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/gwas.png|alt=gwas]]
+* (A) shows GWAAS results at a genome-wide level
+* (B) by simply zooming into the boxed region in (A) we can easily correlate these variants with a genome annotation (not shown)
+* The colour is determined by the *R^2* value.
+* This example uses the available example dataset (Chewapreecha *et al.*) which combines an investigative dataset and a replication dataset. By giving each dataset a different *R^2* value we may give each dataset a different colour. 
 
 <a name="resizing" />
 #### Resizing panels
