@@ -47,6 +47,11 @@ We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic
 
 <a name="annotation" />
 #### Genome Annotation
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
+* The genome annotation panel shows both contigs and genes, which, when hovered over, display the available information.
+* If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
+* If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). 
+
 
 <a name="blocks" />
 #### Genomic Data
