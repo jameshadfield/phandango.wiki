@@ -3,6 +3,8 @@
 * better zooming on trackpads
 * better phylocanvas layout
 * About / help pages moved to github wiki
+* Metadata colours can be supplied in the CSV
+* Bug fixes relating to how grouped metadata was displayed
 
 ## version 0.7.x
 * panels can be resized by dragging on the transparent gray circles at the edges of each panel
