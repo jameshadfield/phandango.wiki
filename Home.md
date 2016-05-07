@@ -10,7 +10,6 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
   1. <a href="Panel Layout#lineGraph">Line graph</a>
   1. <a href="Panel Layout#gwas">GWAS results</a>
   1. <a href="Panel Layout#resizing">Resizing panels</a>
-1. <a href="Roadmap">Roadmap</a>
 1. <a href="FAQ">F.A.Q.</a>
   1. <a href="FAQ#svg">Saving as a vector image</a>
   1. <a href="FAQ#browser">Browser quirks</a>
@@ -19,8 +18,6 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
   1. <a href="FAQ#bug">I've found a bug!</a>
   1. <a href="FAQ#licence">Licence</a>
 1. <a href="Input data formats">Input data formats</a>
-  1. <a href="Input data formats#svg">Saving as a vector image</a>
-  1. <a href="Input data formats#browser">Browser quirks</a>
   1. <a href="Input data formats#trees">Trees</a>
   1. <a href="Input data formats#metadata">Metadata</a>
   1. <a href="Input data formats#annotations">Genome Annotations</a>
@@ -29,6 +26,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
     1. <a href="Input data formats#brat">BRAT NextGen</a>
     1. <a href="Input data formats#roary">ROARY</a>
   1. <a href="Input data formats#gwas">GWAS data</a>
+1. <a href="Roadmap">Roadmap</a>
 1. <a href="#What's-new">What's new? (version changelog)</a>
 
 ***
