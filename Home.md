@@ -18,7 +18,20 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
   1. <a href="FAQ#serverClient">Is my data being uploaded to a server?</a>
   1. <a href="FAQ#bug">I've found a bug!</a>
   1. <a href="FAQ#licence">Licence</a>
-1. <a href="#contact">Who's behind this?</a>
+1. <a href="Input data formats">Input data formats</a>
+  1. <a href="Input data formats#svg">Saving as a vector image</a>
+  1. <a href="Input data formats#browser">Browser quirks</a>
+  1. <a href="Input data formats#trees">Trees</a>
+  1. <a href="Input data formats#metadata">Metadata</a>
+  1. <a href="Input data formats#annotations">Genome Annotations</a>
+  1. <a href="Input data formats#blocks">Genomic data (blocks)</a>
+    1. <a href="Input data formats#gubbins">Gubbins</a>
+    1. <a href="Input data formats#brat">BRAT NextGen</a>
+    1. <a href="Input data formats#roary">ROARY</a>
+  1. <a href="Input data formats#gwas">GWAS data</a>
+1. <a href="#What's-new">What's new? (version changelog)</a>
+
+***
 
 Phandango was designed and built by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](http://www.sanger.ac.uk/people/directory/harris-simon) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
 
