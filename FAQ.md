@@ -1,3 +1,10 @@
+  1. <a href="FAQ#svg">Saving as a vector image</a>
+  1. <a href="FAQ#browser">Browser quirks</a>
+  1. <a href="FAQ#problem">My data didn't display!?!</a>
+  1. <a href="FAQ#serverClient">Is my data being uploaded to a server?</a>
+  1. <a href="FAQ#bug">I've found a bug!</a>
+  1. <a href="FAQ#licence">Licence</a>
+
 <a name="svg" />
 #### Saving as a vector image
 
