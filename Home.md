@@ -43,7 +43,7 @@ We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic
 * Hovering over blocks shows you the data for each block
 * Pressing *k* toggles a key
 * In the settings menu (see link in header or press *s*) you may toggle columns on or off.
-* For help controlling the colours used see [[Input data formats]]
+* You can group columns (so that the same values in different columns have the same colour) as well as providing your own colours - see [[Input data formats#metadata]] for details.
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/meta.png|alt=meta]]
 As an example of how just metadata and a phylogeny can be, this image shows a subset of the Grad *et al.,* data available as an example dataset. Immediately we can identify a subclade which is ceftriaxone susceptable but azithromycin resistant, and start to understand the location of isolates in this clade.
 
