@@ -1,4 +1,3 @@
-## Roadmap
 Phandango is still under development - here's a list of (big) objectives for us, although there is no guarantee that these will be done. As always, we welcome contributions from anyone!
 
 * Back-button support
