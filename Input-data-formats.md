@@ -1,7 +1,10 @@
 1. <a href="#trees">Trees</a>
-1. <a href="#netadata">Metadata</a>
+1. <a href="#metadata">Metadata</a>
 1. <a href="#annotations">Genome Annotations</a>
 1. <a href="#blocks">Genomic data (blocks)</a>
+    1. <a href="#gubbins">Gubbins</a>
+    1. <a href="#brat">BRAT NextGen</a>
+    1. <a href="#roary">ROARY</a>
 1. <a href="#gwas">GWAS data</a>
 
 Data formats in bioinformatics can be problematic so I have tried to make this detailed enough. While we try to identify errors upon parsing, it's not perfect. Yet. 
@@ -55,6 +58,7 @@ Display:
 ### Genomic data (recombination blocks, pan genome output)
 Currently three different file types are parsed, but it shouldn't be hard to convert any block-like data into one of these formats. 
 
+<a name="gubbins" />
 #### [Gubbins](https://github.com/sanger-pathogens/gubbins)
 Gubbins output is in GFF3 format and must end in *.gff* or *.gff3*, similar to the genome annotation ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/gubbinsNAR/EVAL.PMEN1.recombination_predictions.gff)). If you have an old gubbins output file (e.g. _*rec.tab_) then there is a simple python script [here](https://github.com/jameshadfield/phandango/blob/master/scripts/gubbins_tab2gff.py) which will convert it for you. 
 
@@ -65,6 +69,7 @@ Essential fields:
 * Values are surrounded with double quotes, e.g. *snp_count="7";*
 * The *taxa* field is a list of whitespace separated taxon names which must match taxa in the tree in order to be displayed.
 
+<a name="brat" />
 #### [BRAT NextGen](http://www.helsinki.fi/bsg/software/BRAT-NextGen/)
 A tab seperated txt file (i.e. ending in *.txt*) - this has a default file name like *segments\_tabular.txt* ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/PMEN1_recombination/pmen1_segments_tabular.txt)).
 
@@ -75,7 +80,7 @@ LIST OF FOREIGN GENOMIC SEGMENTS:*
 * The second line (the header) is not used
 * Subsequent lines have 6 fields corresponding to (1) block start co-ordinate (integer), (2) block end co-ordinate (integer), (3) origin cluster (integer), (4) home cluster (integer), (5) not used, (6) taxon name (string).
 
-
+<a name="roary" />
 #### [ROARY pan genome](https://github.com/sanger-pathogens/Roary)
 The output file *gene\_presence_absence.csv* is used and this contributes both the annotation data and the block data ([example file](https://github.com/jameshadfield/phandangoExampleData/blob/master/roary_S.Weltevreden/gene_presence_absence.csv)). 
 
