@@ -29,8 +29,9 @@ Format:
 Colour selection:
 
 * The colour scale depends on the type of data in each column (binary, ordinal or continuous), which is inferred from the data, but this is far from perfect!
-* Adding on *:o* or *:c* to the end of the name (in the first row) forces the choice to be ordinal or continuous, respectively.
+* Adding on *:o* or *:c* to the end of the name (in the first row) forces the choice to be ordinal or continuous, respectively. E.g. a header named "year:c" is forced to be a continuous variable.
 * If you want multiple columns to use the same colours for the same values (e.g. so that the value *42* is the same colour in each column), then group these columns by adding an integer to the suffix - e.g. *:o1*. You can have as many groups as you like. 
+* You can specify your own colours as hex values in a separate column. The column header for the hex values must be the same as for the data with *:colour* attached, and to come after the data column. E.g. if you have a column named "year" you can add a second column "year:colour" containing hex values to use as colours. 
 
 <a name="annotations" />
 ### Genome Annotations
