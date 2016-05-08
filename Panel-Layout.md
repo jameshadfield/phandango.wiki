@@ -50,7 +50,7 @@ Pan-genome content is displayed as presence / absence blocks relative to an orde
 The line graph displayed when genomic block data is loaded is flexible and aims to summarise the data in the above panel. * If recombination data is displayed, then a single filled in line (A, black) is shown which summarises the recombination profile over the loaded dataset. 
 * If you highlight a node (by selecting on the tree), then a second line (A, grey) appears which shows the recombination profile for the selected subclade.
 * If both Gubbins & BRAT datasets are loaded, two lines appear (B) which show the differing recombination profiles inferred by each.
-* For pan genome analysis, the filled in line (C, blue) shows the number of isolates carrying a gene at each position. When a sub-tree is selected, a second line appears (C, grey) showing the profile for that sub-tree. By seeing where the two lines intersect you can find regions where only the subtree contains those genomic regions.
+* For pan genome analysis, the filled in line (C, blue) shows the percentage of isolates carrying a gene at each position. When a sub-tree is selected, a second line appears (C, grey) showing the profile for that sub-tree (the percentage of isolates in the subtree).
 
 <a name="gwas" />
 #### GWAS results
