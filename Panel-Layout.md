@@ -65,4 +65,4 @@ The line graph displayed when genomic block data is loaded is flexible and aims 
 #### Resizing panels
 The relative sizes of each panel are most easily adjusted by dragging the small grey circles at the edge of panels, as shown in this screenshot:
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/resizeHandles.png|alt=resizeHandles]]
-If the circles don't work or things go pear shaped, you can change the panel sizes in the settings menu (press *s* to quickly toggle this). Likewise, if the tree dissapears, try right clicking in the tree panel and selecting *redraw original tree*
+If the circles don't work or things go pear shaped, you can change the panel sizes in the settings menu (press *s* to quickly toggle this). Likewise, if the tree disappears, try right clicking in the tree panel and selecting *redraw original tree*
