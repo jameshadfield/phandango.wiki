@@ -4,16 +4,14 @@
 The layout is designed around a phylogeny and a linearized genome, but these are not essential! For instance, you can display just a tree with metadata, or just a genome annotation and GWAS results. The layout is designed to be flexible and display whatever data you provide, and you may resize the panels as you see fit. If you would like to visualise geographical data, such as GPS co-ordinates then you may want to take a look at [microreact](http://www.microreact.org).
 
 
-<a name="tree" />
-#### Phylogenetic tree
+#### [Phylogenetic tree](#tree)
 * You may zoom with a trackpad / mouse wheel, and by holding ctrl/cmd you can zoom the tree in the horizontal direction only. 
 * Drag the tree to move it
 * Right clicking brings up some general display options
 * Right clicking on a node allows you to redraw the subtree  
 We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic Pathogen Surveillance] (http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) to display the tree, so thanks to everyone involved!
 
-<a name="metadata" />
-#### Metadata
+#### [Metadata](#metadata)
 * Metadata appears as coloured blocks in line with the associated taxa in the tree (so a tree is essential).
 * Hovering over blocks shows you the data for each block
 * Pressing *k* toggles a key
@@ -22,16 +20,14 @@ We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/meta.png|alt=meta]]
 As an example of how just metadata and a phylogeny can be, this image shows a subset of the Grad *et al.,* data available as an example dataset. Immediately we can identify a subclade which is ceftriaxone susceptable but azithromycin resistant, and start to understand the location of isolates in this clade.
 
-<a name="annotation" />
-#### Genome Annotation
+#### [Genome Annotation](#annotation)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
 * The genome annotation panel shows both contigs and genes, which, when hovered over, display the available information.
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
 * If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). 
 
 
-<a name="blocks" />
-#### Genomic Data
+#### [Genomic Data](#blocks)
 
 ##### Recombination Blocks
 Recombination regions are displayed as coloured blocks relative to the taxa involved (vertical axis) and the genomic region affected (horizontal axis). 
@@ -44,16 +40,14 @@ Recombination regions are displayed as coloured blocks relative to the taxa invo
 ##### Pan-Genome output
 Pan-genome content is displayed as presence / absence blocks relative to an ordering of genes and contigs which appear in the Genome Annotation panel. Hovering over each block shows you the individual gene name. Note that the ordering of the genes is specific to the input, and should not be thought of as a true genome annotation!
 
-<a name="lineGraph" />
-#### Line graph
+#### [Line graph](#lineGraph)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/lineGraph.png|alt=lineGraph]]
 The line graph displayed when genomic block data is loaded is flexible and aims to summarise the data in the above panel. * If recombination data is displayed, then a single filled in line (A, black) is shown which summarises the recombination profile over the loaded dataset. 
 * If you highlight a node (by selecting on the tree), then a second line (A, grey) appears which shows the recombination profile for the selected subclade.
 * If both Gubbins & BRAT datasets are loaded, two lines appear (B) which show the differing recombination profiles inferred by each.
 * For pan genome analysis, the filled in line (C, blue) shows the percentage of isolates carrying a gene at each position. When a sub-tree is selected, a second line appears (C, grey) showing the profile for that sub-tree (the percentage of isolates in the subtree).
 
-<a name="gwas" />
-#### GWAS results
+#### [GWAS results](#gwas)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/gwas.png|alt=gwas]]
 * If GWAS results are loaded then they replace the line graph
 * (A) shows GWAS results at a genome-wide level
@@ -61,8 +55,7 @@ The line graph displayed when genomic block data is loaded is flexible and aims 
 * The colour is determined by the *R^2* value.
 * This example uses the available example dataset (Chewapreecha *et al.*) which combines an investigative dataset and a replication dataset. By giving each dataset a different *R^2* value we may give each dataset a different colour. 
 
-<a name="resizing" />
-#### Resizing panels
+#### [Resizing panels](#resizing)
 The relative sizes of each panel are most easily adjusted by dragging the small grey circles at the edge of panels, as shown in this screenshot:
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/resizeHandles.png|alt=resizeHandles]]
 If the circles don't work or things go pear shaped, you can change the panel sizes in the settings menu (press *s* to quickly toggle this). Likewise, if the tree disappears, try right clicking in the tree panel and selecting *redraw original tree*
