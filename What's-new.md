@@ -1,4 +1,5 @@
 ## version 0.8.x
+* Publication on [bioRxiv](http://biorxiv.org/content/early/2017/03/22/119545)
 * Firefox support!
 * better zooming on trackpads
 * better phylocanvas layout
