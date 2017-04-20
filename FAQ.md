@@ -5,8 +5,7 @@
   1. <a href="FAQ#bug">I've found a bug!</a>
   1. <a href="FAQ#licence">Licence</a>
 
-<a name="svg" />
-#### Saving as a vector image
+#### [Saving as a vector image](#svg)
 
 * Pressing *p* will save the data, as currently displayed, as a vector SVG file.
 * The saved filename (in most browsers) is *Phandango.svg*, however in Safari this is downloaded as *Untitled* which can be manually renamed to *.svg*.
