@@ -13,16 +13,16 @@ All of the raw files which you can use as the online examples are available [her
 
 
 ### [Phylogenies (Trees)](#trees)
-Phylogenies form the backbone of the visualization as they link together all the other data. While it is possible to use phandango without them for GWAS-type graphs, all metadata, recombination blocks and pan-genome content relies on them.
+Phylogenies form the backbone of the visualization as they link together all the other data. While it is possible to use Phandango without them for GWAS-type graphs, all metadata, recombination blocks and pan-genome content relies on them.
 
-Trees must be in [Newick format](http://evolution.genetics.washington.edu/phylip/newicktree.html) and must end in *.tre* or *.tree*. Newick is the standard output from most tree drawing software (e.g. [RAxML](http://sco.h-its.org/exelixis/software.html)), but not all. If you need to convert your tree to a different format try using [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) but watch out - often single quotations are added around taxon names which must be manually removed! Notably Nexus files are not supported. 
+Trees must be in [Newick format](http://evolution.genetics.washington.edu/phylip/newicktree.html) and must end in *.tre* or *.tree* ([example here](https://github.com/jameshadfield/phandangoExampleData/tree/master/PMEN1_recombination/gubbins.tre)). Newick is the standard output from most tree drawing software (e.g. [RAxML](http://sco.h-its.org/exelixis/software.html)), but not all. If you need to convert your tree to a different format try using [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) but watch out - often single quotations are added around taxon names which must be manually removed! Notably Nexus files are not currently supported. 
 
 ### [Metadata](#metadata)
-Metadata is displayed to the right of the tree (so a tree must exist!) and the taxon names here must match those in the tree. Which columns are displayed can be controlled in the settings menu, and a key can be displayed by pressing *k*. 
+Metadata is displayed to the right of the tree. A corresponding tree with matching taxon names must be loaded for the metadata to be displayed. Which columns are displayed can be controlled in the settings menu, and a key can be toggled by pressing *k*. 
 
 Format:
 
-* comma seperated values (CSV) file ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/gubbinsGono/ESC_resistance_groups.csv))
+* comma separated values (CSV) file ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/gubbinsGono/ESC_resistance_groups.csv))
 * File ending in *.csv*
 * The first line is used for the column headers
 * The first column contains the taxon names, which must match those in the tree
@@ -56,17 +56,17 @@ Currently three different file types are parsed, but it shouldn't be hard to con
 
 #### [Gubbins](#gubbins)
 Gubbins output is in GFF3 format and must end in *.gff* or *.gff3*, similar to the genome annotation ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/gubbinsNAR/EVAL.PMEN1.recombination_predictions.gff)). If you have an old gubbins output file (e.g. _*rec.tab_) then there is a simple python script [here](https://github.com/jameshadfield/phandango/blob/master/scripts/gubbins_tab2gff.py) which will convert it for you. 
-The gubbins software is available [here](https://github.com/sanger-pathogens/gubbins)
+The Gubbins software is available [here](https://github.com/sanger-pathogens/gubbins)
 
 Essential fields:
 
 * The second field of each line (except the headers) must be *GUBBINS*, to distinguish these files from annotation GFFs. 
-* The semi-colon selerated info string (field 9) must contain the following strings *neg\_log\_likelihood*, *taxa* and *snp_count*
+* The semi-colon separated info string (field 9) must contain the following strings *neg\_log\_likelihood*, *taxa* and *snp_count*
 * Values are surrounded with double quotes, e.g. *snp_count="7";*
 * The *taxa* field is a list of whitespace separated taxon names which must match taxa in the tree in order to be displayed.
 
 #### [BRAT NextGen](#brat)
-A tab seperated txt file (i.e. ending in *.txt*) - this has a default file name like *segments\_tabular.txt* ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/PMEN1_recombination/pmen1_segments_tabular.txt)). BRATNextGen software is available [here](http://www.helsinki.fi/bsg/software/BRAT-NextGen/)
+A tab separated txt file (i.e. ending in *.txt*) - this has a default file name like *segments\_tabular.txt* ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/PMEN1_recombination/pmen1_segments_tabular.txt)). BRATNextGen software is available [here](http://www.helsinki.fi/bsg/software/BRAT-NextGen/)
 
 Format:
 
@@ -82,7 +82,7 @@ This CSV file is often huge and can cause browsers to crash. There is a simple p
 
 ### [Scatterplots (Manhattan plots)](#gwas)
 
-GWAS results are in plink format, i.e. a tab deliminated file with header line similar to
+GWAS results are in plink format, i.e. a tab delimited file with header line similar to
 `#CHR SNP BP minLOG10(P) log10(p) r^2`
 
 * The 3rd column is as the genome co-ordinate
