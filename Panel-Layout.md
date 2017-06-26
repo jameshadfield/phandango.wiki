@@ -1,7 +1,7 @@
 
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/panels.png|alt=panels]]
 
-The layout is designed around a phylogeny and a linearized genome, but these are not essential! For instance, you can display just a tree with metadata, or just a genome annotation and GWAS results. The layout is designed to be flexible and display whatever data you provide, and you may resize the panels as you see fit. If you would like to visualise geographical data, such as GPS co-ordinates then you may want to take a look at [microreact](http://www.microreact.org).
+The layout is designed around a phylogeny and a linearised genome, but these are not essential! For instance, you can display just a tree with metadata, or just a genome annotation and GWAS results. The layout is designed to be flexible and display whatever data you provide, and you may resize the panels as you see fit. If you would like to visualise geographical data, such as GPS co-ordinates then you may want to take a look at [microreact](http://www.microreact.org).
 
 
 #### [Phylogenetic tree](#tree)
@@ -18,7 +18,7 @@ We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic
 * In the settings menu (see link in header or press *s*) you may toggle columns on or off.
 * You can group columns (so that the same values in different columns have the same colour) as well as providing your own colours - see [[Input data formats#metadata]] for details.
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/meta.png|alt=meta]]
-As an example of how just metadata and a phylogeny can be, this image shows a subset of the Grad *et al.,* data available as an example dataset. Immediately we can identify a subclade which is ceftriaxone susceptable but azithromycin resistant, and start to understand the location of isolates in this clade.
+As an example of how just metadata and a phylogeny can be, this image shows a subset of the Grad *et al.,* data available as an example dataset. Immediately we can identify a subclade which is ceftriaxone susceptible but azithromycin resistant, and start to understand the location of isolates in this clade.
 
 #### [Genome Annotation](#annotation)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
