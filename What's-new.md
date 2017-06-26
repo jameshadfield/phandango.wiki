@@ -8,7 +8,7 @@
 * Bug fixes relating to how grouped metadata was displayed
 
 ## version 0.7.x
-* panels can be resized by dragging on the transparent gray circles at the edges of each panel
+* panels can be resized by dragging on the transparent grey circles at the edges of each panel
 * default layout now better represents loaded data
 * you can now drag + zoom on the small genome (top left)
 * more options in the settings panel
