@@ -13,7 +13,7 @@ All of the raw files which you can use as the online examples are available [her
 
 
 ### [Phylogenies (Trees)](#trees)
-Phylogenies form the backbone of the visualization as they link together all the other data. While it is possible to use Phandango without them for GWAS-type graphs, all metadata, recombination blocks and pan-genome content relies on them.
+Phylogenies form the backbone of the visualisation as they link together all the other data. While it is possible to use Phandango without them for GWAS-type graphs, all metadata, recombination blocks and pan-genome content relies on them.
 
 Trees must be in [Newick format](http://evolution.genetics.washington.edu/phylip/newicktree.html) and must end in *.tre* or *.tree* ([example here](https://github.com/jameshadfield/phandangoExampleData/tree/master/PMEN1_recombination/gubbins.tre)). Newick is the standard output from most tree drawing software (e.g. [RAxML](http://sco.h-its.org/exelixis/software.html)), but not all. If you need to convert your tree to a different format try using [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) but watch out - often single quotations are added around taxon names which must be manually removed! Notably Nexus files are not currently supported. 
 
