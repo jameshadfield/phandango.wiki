@@ -35,7 +35,7 @@ Colour selection:
 * You can specify your own colours as hex values in a separate column. The column header for the hex values must be the same as for the data with *:colour* attached, and to come after the data column. E.g. if you have a column named "year" you can add a second column "year:colour" containing hex values to use as colours. 
 
 ### [Genome Annotations](#annotations)
-Annotations appear in the top right of the display and are nearly essential for interpreting recombination / GWAS results. They must be in [GFF3](http://gmod.org/wiki/GFF3#GFF3_Format) format and end in *.gff* or *.gff3*. Parsing GFF files is error prone so it's worth looking at an [example file](https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/gubbinsNAR/Spn23f.gff), especially the first two lines:
+Annotations appear in the top right of the display and are required for visualising recombination / GWAS results. They must be in [GFF3](http://gmod.org/wiki/GFF3#GFF3_Format) format and end in *.gff* or *.gff3*. Parsing GFF files is error prone so it's worth looking at an [example file](https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/gubbinsNAR/Spn23f.gff), especially the first two lines:
 ```
 ##gff-version 3
 ##sequence-region <chromosome name> 1 <chromosome length>
