@@ -14,14 +14,14 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
     1. <a href="How To Use#gwas-results">GWAS (Manhatten plots)</a>
 
 1. <a href="Input data formats">Input Data Formats</a>
-    1. <a href="Input data formats#trees">Phylogenies (trees)</a>
+    1. <a href="Input data formats#phylogenies-trees">Phylogenies (trees)</a>
     1. <a href="Input data formats#metadata">Metadata</a>
-    1. <a href="Input data formats#annotations">Genome Annotations</a>
-    1. <a href="Input data formats#blocks">Genomic data</a>
+    1. <a href="Input data formats#genome-annotations">Genome Annotations</a>
+    1. <a href="Input data formats#genomic-data-recombination-blocks-pan-genome-output">Genomic data</a>
         1. <a href="Input data formats#gubbins">Gubbins (recombination data)</a>
-        1. <a href="Input data formats#brat">BRAT NextGen (recombination data)</a>
-        1. <a href="Input data formats#roary">ROARY (pan genome data)</a>
-    1. <a href="Input data formats#gwas">GWAS data</a>
+        1. <a href="Input data formats#brat-nextgen">BRAT NextGen (recombination data)</a>
+        1. <a href="Input data formats#roary-pan-genome">ROARY (pan genome data)</a>
+    1. <a href="Input data formats#manhattan-plots">Manhattan plots (GWAS data)</a>
 
 1. <a href="FAQ">Frequently Asked Questions / Problems</a>
     1. <a href="FAQ#svg">Saving as a vector image</a>
