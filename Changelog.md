@@ -26,3 +26,5 @@
 * Roary fragments are now displayed
 * animated logo
 * new layout
+
+# Roadmap (plans for the future of phandango)
