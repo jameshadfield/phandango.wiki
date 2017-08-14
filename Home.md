@@ -1,6 +1,6 @@
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/logo600.png|alt=logo]]
 
-Phandango is a fully interactive tool to allow visualisation of a phylogenetic tree, associated metadata and genomic information such as recombination blocks, pan-genome contents or GWAS results. It's an interactive web app, so you just open [this page](https://jameshadfield.github.io/phandango) and drag your data files onto the browser, or load any of the examples available in the app.
+Phandango is a fully interactive tool to allow visualisation of a phylogenetic tree, associated metadata and genomic information such as recombination blocks, pan-genome contents or GWAS results. It's an interactive web app, so you just open [phandango.net](https://jameshadfield.github.io/phandango) and drag your data files onto the browser, or load any of the provided examples.
 
 ***
 
@@ -33,7 +33,8 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 
 ***
 
-Phandango was designed and built by [James Hadfield](mailto:jh22@sanger.ac.uk) (PhD student) and [Simon Harris](http://www.sanger.ac.uk/people/directory/harris-simon) (Senior Staff Scientist) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
+Phandango was designed and built by [James Hadfield](mailto:jh22@sanger.ac.uk) and [Simon Harris](http://www.sanger.ac.uk/people/directory/harris-simon) at the [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk), Cambridge, U.K.
+James now works on [nextstrain](http://www.nextstrain.org) at the Fred Hutch in Seattle.
 
 Many thanks to [The Centre for Genomic Pathogen Surveillance (CGPS)](http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) especially Richard Goater for help and advice.
 
