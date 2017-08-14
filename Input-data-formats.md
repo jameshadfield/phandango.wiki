@@ -1,12 +1,3 @@
-1. <a href="#trees">Trees</a>
-1. <a href="#metadata">Metadata</a>
-1. <a href="#annotations">Genome Annotations</a>
-1. <a href="#blocks">Genomic data (blocks)</a>
-    1. <a href="#gubbins">Gubbins</a>
-    1. <a href="#brat">BRAT NextGen</a>
-    1. <a href="#roary">ROARY</a>
-1. <a href="#gwas">GWAS data</a>
-
 Data formats in bioinformatics can be problematic so I have tried to make this detailed enough. While we try to identify errors upon parsing, this is hard to do. Please get in touch if your data doesn't work.
 
 The files mentioned in this page are taken from the examples on [phandango.net](http://phandango.net). Please note that in most cases one cannot load individual files - for instance, metadata cannot be loaded without a phylogeny. **Individual files are referenced here for the sole purposes of understanding the required file formats.** The example datasets in their entirety are available [here](https://github.com/jameshadfield/phandangoExampleData).
@@ -75,7 +66,7 @@ Format:
 * Subsequent lines have 6 fields corresponding to (1) block start co-ordinate (integer), (2) block end co-ordinate (integer), (3) origin cluster (integer), (4) home cluster (integer), (5) not used, (6) taxon name (string).
 
 #### ROARY pan genome
-The output file `gene\_presence_absence.csv` is used and this contributes both the annotation data and the block data ([example file](https://github.com/jameshadfield/phandangoExampleData/blob/master/roary_S.Weltevreden/gene_presence_absence.csv)). The ROARY software is available [here](https://github.com/sanger-pathogens/Roary).
+The output file `gene_presence_absence.csv` is used and this contributes both the annotation data and the block data ([example file](https://github.com/jameshadfield/phandangoExampleData/blob/master/roary_S.Weltevreden/gene_presence_absence.csv)). The ROARY software is available [here](https://github.com/sanger-pathogens/Roary).
 
 This CSV file is often huge and can cause browsers to crash. There is a simple python script [here](https://github.com/jameshadfield/phandango/blob/master/scripts/minimiseROARY.py) which minimises this file. It also seems to cause the output to SVG to crash - if it's this big then consider a screenshot instead!
 
