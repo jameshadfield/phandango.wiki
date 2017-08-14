@@ -27,12 +27,12 @@ Note: the tree is drawn using the [phylocanvas](http://phylocanvas.org/) library
 
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/meta.png|alt=meta]]
 
-This screenshot (available as an example within [phandango.net](http://www.phandango.net)), shows the power of displaying metadata next to a phylogeny - a ceftriaxone susceptible, but azithromycin resistant subclade is immediately identifiable. 
+This screenshot (of an example dataset from [phandango.net](http://www.phandango.net)), shows the power of displaying metadata next to a phylogeny - a ceftriaxone susceptible, but azithromycin resistant subclade is immediately identifiable. 
 Data taken from [Grad *et al.*, Lancet Indec Dis 2014](http://www.thelancet.com/journals/laninf/article/PIIS1473-3099%2813%2970693-5/abstract).
 
 ## [Genome Annotation](#annotation)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
-* The genome annotation panel shows both contigs and genes, which, when hovered over, display the available information.
+* The genome annotation panel shows the linerised genome, with genes displayed as rectangles - hover over these to display the available information.
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
 * If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). 
 
@@ -44,7 +44,7 @@ Recombination regions are displayed as coloured blocks relative to the taxa invo
 * Because Gubbins provides some metadata with each block (number of SNPs e.t.c), hovering over Gubbins blocks displays this.
 * Gubbins blocks are coloured red if they are *ancestral*, i.e. occurred at a non-terminal node, and blue if they only affect one isolate, i.e. happened at the leaf.
 * BRAT NextGen provides the *homeCluster* information with blocks which can be used to infer which part of the tree was the donor. These are indicated as a column of metadata and contribute the colour of the blocks.
-* If Gubbins and BratNextGen data are loaded, as in the PMEN1 example, you may toggle between the different datasets via the settings menu of the key shortcuts *z*, *x*, *c* and *v*, as shown in the following gif. This toggles between Gubbins (*z*); Gubbins Per Taxa, i.e. every event occurs at the leaf similar to BRAT NextGen (*x*); BRAT NextGen (*c*) and a merge (*v*), where Gubbins-only regions are blue, BRAT NextGen-only regions are orange and green indicates regions inferred by both algorithms. 
+* If Gubbins and BratNextGen data are loaded, as in the PMEN1 example, you may toggle between the different datasets via the settings menu of the key shortcuts `z`, `x`, `c` and `v`, as shown in the following gif. This toggles between Gubbins (`z`); Gubbins Per Taxa, i.e. every event occurs at the leaf similar to BRAT NextGen (`x`); BRAT NextGen (`c`) and a merge (`v`). In the merge, Gubbins-only regions are blue, BRAT NextGen-only regions are orange and green indicates regions inferred by both algorithms. 
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/toggleBlocks.gif|alt=zxcv]]
 
 ### Pan-Genome output
@@ -62,5 +62,5 @@ The line graph displayed when genomic block data is loaded is flexible and aims 
 * If GWAS results are loaded then they replace the line graph
 * (A) shows GWAS results at a genome-wide level
 * (B) by simply zooming into the boxed region in (A) we can easily correlate these variants with a genome annotation (not shown)
-* The colour is determined by the *R^2* value.
-* This example uses the available example dataset (Chewapreecha *et al.*) which combines an investigative dataset and a replication dataset. By giving each dataset a different *R^2* value we may give each dataset a different colour. 
+* The colour is determined by the `R^2` value.
+* This example uses the available example dataset (Chewapreecha *et al.*) which combines an investigative dataset and a replication dataset. By giving each dataset a different `R^2` value we may give each dataset a different colour. 
