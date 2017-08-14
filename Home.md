@@ -4,7 +4,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 
 ***
 
-1. <a href="How To Use">Panel Layout</a>
+1. <a href="How To Use">How To Use</a>
     1. <a href="How To Use#panellayout">Panel Layout</a>
     1. <a href="How To Use#tree">Phylogeny</a>
     1. <a href="How To Use#metadata">Metadata</a>
@@ -13,7 +13,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
     1. <a href="How To Use#lineGraph">Line graph</a>
     1. <a href="How To Use#gwas">GWAS (Manhatten plots)</a>
 
-1. <a href="Input data formats">Input data formats</a>
+1. <a href="Input data formats">Input Data Formats</a>
     1. <a href="Input data formats#trees">Phylogenies (trees)</a>
     1. <a href="Input data formats#metadata">Metadata</a>
     1. <a href="Input data formats#annotations">Genome Annotations</a>
@@ -23,7 +23,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
         1. <a href="Input data formats#roary">ROARY (pan genome data)</a>
     1. <a href="Input data formats#gwas">GWAS data</a>
 
-1. <a href="FAQ">F.A.Q.</a>
+1. <a href="FAQ">Frequently Asked Questions / Problems</a>
     1. <a href="FAQ#svg">Saving as a vector image</a>
     1. <a href="FAQ#browser">Browser quirks</a>
     1. <a href="FAQ#problem">My data didn't display!?!</a>
@@ -31,8 +31,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
     1. <a href="FAQ#bug">I've found a bug!</a>
     1. <a href="FAQ#licence">Licence</a>
 
-1. <a href="Roadmap">Roadmap</a>
-1. <a href="#What's-new">What's new? (version changelog)</a>
+1. <a href="Changelog">Changelog & Roadmap </a>
 
 ***
 
