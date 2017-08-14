@@ -11,14 +11,14 @@ Panels can be resized by dragging the small grey circles at the edge of panels, 
 Alternatively one can change the panel sizes in the settings menu (accessed by pressing `s` or clicking the link at the top of the screen). Note: if the tree disappears, try right clicking in the tree panel and selecting `redraw original tree`.
 
 
-## [Phylogenetic tree](#tree)
+## Phylogenetic tree
 * You may zoom with a trackpad / mouse wheel, and by holding `control` or `command` you can zoom the tree in the horizontal direction only 
 * Drag the tree to move it
 * Right clicking brings up some general display options
 * Right clicking on a node allows you to redraw the subtree  
 Note: the tree is drawn using the [phylocanvas](http://phylocanvas.org/) library, developed at the [CGPS] (http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps).
 
-## [Metadata](#metadata)
+## Metadata
 * Metadata appears as coloured blocks in line with the associated taxa in the tree (so a tree is essential).
 * Hovering over blocks shows you the data for each block
 * Pressing `k` toggles a key
@@ -30,14 +30,14 @@ Note: the tree is drawn using the [phylocanvas](http://phylocanvas.org/) library
 This screenshot (of an example dataset from [phandango.net](http://www.phandango.net)), shows the power of displaying metadata next to a phylogeny - a ceftriaxone susceptible, but azithromycin resistant subclade is immediately identifiable. 
 Data taken from [Grad *et al.*, Lancet Indec Dis 2014](http://www.thelancet.com/journals/laninf/article/PIIS1473-3099%2813%2970693-5/abstract).
 
-## [Genome Annotation](#annotation)
+## Genome Annotation
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
 * The genome annotation panel shows the linerised genome, with genes displayed as rectangles - hover over these to display the available information.
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
 * If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). 
 
 
-## [Genomic Data](#blocks)
+## Genomic Data
 
 ### Recombination Blocks
 Recombination regions are displayed as coloured blocks relative to the taxa involved (vertical axis) and the genomic region affected (horizontal axis). 
@@ -50,14 +50,14 @@ Recombination regions are displayed as coloured blocks relative to the taxa invo
 ### Pan-Genome output
 Pan-genome content is displayed as presence / absence blocks relative to an ordering of genes and contigs which appear in the Genome Annotation panel. Hovering over each block shows you the individual gene name. Note that the ordering of the genes is specific to the input, and should not be thought of as a true genome annotation!
 
-## [Line graph](#lineGraph)
+## Line graph
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/lineGraph.png|alt=lineGraph]]
 The line graph displayed when genomic block data is loaded is flexible and aims to summarise the data in the above panel. * If recombination data is displayed, then a single filled in line (A, black) is shown which summarises the recombination profile over the loaded dataset. 
 * If you highlight a node (by selecting on the tree), then a second line (A, grey) appears which shows the recombination profile for the selected subclade.
 * If both Gubbins & BRAT datasets are loaded, two lines appear (B) which show the differing recombination profiles inferred by each.
 * For pan genome analysis, the filled in line (C, blue) shows the percentage of isolates carrying a gene at each position. When a sub-tree is selected, a second line appears (C, grey) showing the profile for that sub-tree (the percentage of isolates in the subtree).
 
-## [GWAS results](#gwas)
+## GWAS results
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/gwas.png|alt=gwas]]
 * If GWAS results are loaded then they replace the line graph
 * (A) shows GWAS results at a genome-wide level
