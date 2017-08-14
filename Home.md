@@ -4,30 +4,33 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 
 ***
 
-1. <a href="Panel Layout">Panel Layout</a>
-    1. <a href="Panel Layout#tree">Phylogeny</a>
-   1. <a href="Panel Layout#metadata">Metadata</a>
-  1. <a href="Panel Layout#annotation">Genome Annotation</a>
-  1. <a href="Panel Layout#blocks">Recombination Blocks / Pan genome blocks</a>
-  1. <a href="Panel Layout#lineGraph">Line graph</a>
-  1. <a href="Panel Layout#gwas">GWAS results</a>
-  1. <a href="Panel Layout#resizing">Resizing panels</a>
-1. <a href="FAQ">F.A.Q.</a>
-  1. <a href="FAQ#svg">Saving as a vector image</a>
-  1. <a href="FAQ#browser">Browser quirks</a>
-  1. <a href="FAQ#problem">My data didn't display!?!</a>
-  1. <a href="FAQ#serverClient">Is my data being uploaded to a server?</a>
-  1. <a href="FAQ#bug">I've found a bug!</a>
-  1. <a href="FAQ#licence">Licence</a>
+1. <a href="How To Use">Panel Layout</a>
+    1. <a href="How To Use#panellayout">Panel Layout</a>
+    1. <a href="How To Use#tree">Phylogeny</a>
+    1. <a href="How To Use#metadata">Metadata</a>
+    1. <a href="How To Use#annotation">Genome Annotation</a>
+    1. <a href="How To Use#blocks">Recombination Blocks / Pan genome blocks</a>
+    1. <a href="How To Use#lineGraph">Line graph</a>
+    1. <a href="How To Use#gwas">GWAS (Manhatten plots)</a>
+
 1. <a href="Input data formats">Input data formats</a>
-  1. <a href="Input data formats#trees">Trees</a>
-  1. <a href="Input data formats#metadata">Metadata</a>
-  1. <a href="Input data formats#annotations">Genome Annotations</a>
-  1. <a href="Input data formats#blocks">Genomic data (blocks)</a>
-    1. <a href="Input data formats#gubbins">Gubbins</a>
-    1. <a href="Input data formats#brat">BRAT NextGen</a>
-    1. <a href="Input data formats#roary">ROARY</a>
-  1. <a href="Input data formats#gwas">GWAS data</a>
+    1. <a href="Input data formats#trees">Phylogenies (trees)</a>
+    1. <a href="Input data formats#metadata">Metadata</a>
+    1. <a href="Input data formats#annotations">Genome Annotations</a>
+    1. <a href="Input data formats#blocks">Genomic data</a>
+        1. <a href="Input data formats#gubbins">Gubbins (recombination data)</a>
+        1. <a href="Input data formats#brat">BRAT NextGen (recombination data)</a>
+        1. <a href="Input data formats#roary">ROARY (pan genome data)</a>
+    1. <a href="Input data formats#gwas">GWAS data</a>
+
+1. <a href="FAQ">F.A.Q.</a>
+    1. <a href="FAQ#svg">Saving as a vector image</a>
+    1. <a href="FAQ#browser">Browser quirks</a>
+    1. <a href="FAQ#problem">My data didn't display!?!</a>
+    1. <a href="FAQ#serverClient">Is my data being uploaded to a server?</a>
+    1. <a href="FAQ#bug">I've found a bug!</a>
+    1. <a href="FAQ#licence">Licence</a>
+
 1. <a href="Roadmap">Roadmap</a>
 1. <a href="#What's-new">What's new? (version changelog)</a>
 
