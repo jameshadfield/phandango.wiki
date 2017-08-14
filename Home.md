@@ -6,12 +6,12 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 
 1. <a href="How To Use">How To Use</a>
     1. <a href="How To Use#panel-layout">Panel Layout</a>
-    1. <a href="How To Use#tree">Phylogeny</a>
+    1. <a href="How To Use#phylogenetic-tree">Phylogeny</a>
     1. <a href="How To Use#metadata">Metadata</a>
-    1. <a href="How To Use#annotation">Genome Annotation</a>
-    1. <a href="How To Use#blocks">Recombination / Pan-genome blocks</a>
-    1. <a href="How To Use#lineGraph">Line graph</a>
-    1. <a href="How To Use#gwas">GWAS (Manhatten plots)</a>
+    1. <a href="How To Use#genome-annotation">Genome Annotation</a>
+    1. <a href="How To Use#genomic-data">Recombination / Pan-genome blocks</a>
+    1. <a href="How To Use#line-graph">Line graph</a>
+    1. <a href="How To Use#gwas-results">GWAS (Manhatten plots)</a>
 
 1. <a href="Input data formats">Input Data Formats</a>
     1. <a href="Input data formats#trees">Phylogenies (trees)</a>
