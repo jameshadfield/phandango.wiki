@@ -55,18 +55,18 @@ Display:
 Currently three different file types are parsed, but it shouldn't be hard to convert any block-like data into one of these formats. 
 
 #### [Gubbins](#gubbins)
-Gubbins output is in GFF3 format and must end in *.gff* or *.gff3*, similar to the genome annotation ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/gubbinsNAR/EVAL.PMEN1.recombination_predictions.gff)). If you have an old gubbins output file (e.g. _*rec.tab_) then there is a simple python script [here](https://github.com/jameshadfield/phandango/blob/master/scripts/gubbins_tab2gff.py) which will convert it for you. 
+Gubbins output is in GFF3 format and must end in `.gff` or `.gff3`, similar to the genome annotation ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/gubbinsNAR/EVAL.PMEN1.recombination_predictions.gff)). If you have an old gubbins output file (e.g. `*rec.tab`) then there is a simple python script [here](https://github.com/jameshadfield/phandango/blob/master/scripts/gubbins_tab2gff.py) which will convert it for you. 
 The Gubbins software is available [here](https://github.com/sanger-pathogens/gubbins)
 
 Essential fields:
 
 * The second field of each line (except the headers) must be `GUBBINS`, to distinguish these files from annotation GFFs. 
-* The semi-colon separated info string (field 9) must contain the following strings `neg\_log\_likelihood`, `taxa` and `snp_count`
+* The semi-colon separated info string (field 9) must contain the following strings `neg_log_likelihood`, `taxa` and `snp_count`
 * Values are surrounded with double quotes, e.g. `snp_count="7";`
 * The `taxa` field is a list of whitespace separated taxon names which must match taxa in the tree in order to be displayed.
 
 #### [BRAT NextGen](#brat)
-A tab separated txt file (i.e. ending in `.txt`) - this has a default file name like `segments\_tabular.txt` ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/PMEN1_recombination/pmen1_segments_tabular.txt)). BRATNextGen software is available [here](http://www.helsinki.fi/bsg/software/BRAT-NextGen/)
+A tab separated txt file (i.e. ending in `.txt`) - this has a default file name like `segments_tabular.txt` ([example here](https://github.com/jameshadfield/phandangoExampleData/blob/master/PMEN1_recombination/pmen1_segments_tabular.txt)). BRATNextGen software is available [here](http://www.helsinki.fi/bsg/software/BRAT-NextGen/)
 
 Format:
 
