@@ -1,28 +1,36 @@
-How To Use
+Phandango is designed around displaying a phylogeny (tree) linked to metadata and/or genomic data such as recombination blocks or pan-genome content. These files are displayed in the app when the appropriate files are dragged onto the browser (or one of the examples is loaded from the app). Note that in nearly all cases a tree is essential!
 
-#### [Panel Layout](#panellayout)
+
+### [Panel Layout](#panellayout)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/panels.png|alt=panels]]
 
-The layout is designed around a phylogeny and a linearised genome, but these are not essential! For instance, you can display just a tree with metadata, or just a genome annotation and GWAS results. The layout is designed to be flexible and display whatever data you provide, and you may resize the panels as you see fit. If you would like to visualise geographical data, such as GPS co-ordinates then you may want to take a look at [microreact](http://www.microreact.org).
+The layout is designed to be flexible and display whatever data you provide (trees, metadata, genomic data - see below). We have attempted to display warnings for inappropriate combinations of data-types, for instance trying to display metadata without a phylogeny. If you would like to visualise geographical data, such as GPS co-ordinates then you may want to take a look at [microreact](http://www.microreact.org).
+
+Panels can be resized by dragging the small grey circles at the edge of panels, as shown in this screenshot:
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/resizeHandles.png|alt=resizeHandles]]
+Alternatively one can change the panel sizes in the settings menu (accessed by pressing `s` or clicking the link at the top of the screen). Note: if the tree disappears, try right clicking in the tree panel and selecting `redraw original tree`.
 
 
-#### [Phylogenetic tree](#tree)
-* You may zoom with a trackpad / mouse wheel, and by holding ctrl/cmd you can zoom the tree in the horizontal direction only. 
+### [Phylogenetic tree](#tree)
+* You may zoom with a trackpad / mouse wheel, and by holding `control` or `command` you can zoom the tree in the horizontal direction only 
 * Drag the tree to move it
 * Right clicking brings up some general display options
 * Right clicking on a node allows you to redraw the subtree  
-We use [phylocanvas](http://phylocanvas.org/) created by the [Centre for Genomic Pathogen Surveillance] (http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps) to display the tree, so thanks to everyone involved!
+Note: the tree is drawn using the [phylocanvas](http://phylocanvas.org/) library, developed at the [CGPS] (http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps).
 
 #### [Metadata](#metadata)
 * Metadata appears as coloured blocks in line with the associated taxa in the tree (so a tree is essential).
 * Hovering over blocks shows you the data for each block
-* Pressing *k* toggles a key
-* In the settings menu (see link in header or press *s*) you may toggle columns on or off.
-* You can group columns (so that the same values in different columns have the same colour) as well as providing your own colours - see [[Input data formats#metadata]] for details.
-[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/meta.png|alt=meta]]
-As an example of how just metadata and a phylogeny can be, this image shows a subset of the Grad *et al.,* data available as an example dataset. Immediately we can identify a subclade which is ceftriaxone susceptible but azithromycin resistant, and start to understand the location of isolates in this clade.
+* Pressing `k` toggles a key
+* In the settings menu (see link in header or press `s`) you may toggle columns on or off.
+* You can group columns (so that the same values in different columns have the same colour) as well as providing your own colours (see [[Input data formats#metadata]] for details on how to format these files).
 
-#### [Genome Annotation](#annotation)
+[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/meta.png|alt=meta]]
+
+This screenshot (available as an example within [phandango.net](http://www.phandango.net)), shows the power of displaying metadata next to a phylogeny - a ceftriaxone susceptible, but azithromycin resistant subclade is immediately identifiable. 
+Data taken from [Grad *et al.*, Lancet Indec Dis 2014](http://www.thelancet.com/journals/laninf/article/PIIS1473-3099%2813%2970693-5/abstract).
+
+### [Genome Annotation](#annotation)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
 * The genome annotation panel shows both contigs and genes, which, when hovered over, display the available information.
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
@@ -56,8 +64,3 @@ The line graph displayed when genomic block data is loaded is flexible and aims 
 * (B) by simply zooming into the boxed region in (A) we can easily correlate these variants with a genome annotation (not shown)
 * The colour is determined by the *R^2* value.
 * This example uses the available example dataset (Chewapreecha *et al.*) which combines an investigative dataset and a replication dataset. By giving each dataset a different *R^2* value we may give each dataset a different colour. 
-
-#### [Resizing panels](#resizing)
-The relative sizes of each panel are most easily adjusted by dragging the small grey circles at the edge of panels, as shown in this screenshot:
-[[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/resizeHandles.png|alt=resizeHandles]]
-If the circles don't work or things go pear shaped, you can change the panel sizes in the settings menu (press *s* to quickly toggle this). Likewise, if the tree disappears, try right clicking in the tree panel and selecting *redraw original tree*
