@@ -5,7 +5,7 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 ***
 
 1. <a href="How To Use">How To Use</a>
-    1. <a href="How To Use#panellayout">Panel Layout</a>
+    1. <a href="How To Use#panel-layout">Panel Layout</a>
     1. <a href="How To Use#tree">Phylogeny</a>
     1. <a href="How To Use#metadata">Metadata</a>
     1. <a href="How To Use#annotation">Genome Annotation</a>
