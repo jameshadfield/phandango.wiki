@@ -7,9 +7,9 @@
     1. <a href="#roary">ROARY</a>
 1. <a href="#gwas">GWAS data</a>
 
-Data formats in bioinformatics can be problematic so I have tried to make this detailed enough. While we try to identify errors upon parsing, it's not perfect. Yet. 
+Data formats in bioinformatics can be problematic so I have tried to make this detailed enough. While we try to identify errors upon parsing, this is hard to do. Please get in touch if your data doesn't work.
 
-All of the raw files which you can use as the online examples are available [here](https://github.com/jameshadfield/phandangoExampleData).
+The files mentioned in this page are taken from the examples on [phandango.net](http://phandango.net). Please note that in most cases one cannot load individual files - for instance, metadata cannot be loaded without a phylogeny. **Individual files are referenced here for the sole purposes of understanding the required file formats.** The example datasets in their entirety are available [here](https://github.com/jameshadfield/phandangoExampleData).
 
 
 ### [Phylogenies (Trees)](#trees)
