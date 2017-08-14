@@ -24,11 +24,9 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
     1. <a href="Input data formats#manhattan-plots">Manhattan plots (GWAS data)</a>
 
 1. <a href="FAQ">Frequently Asked Questions / Problems</a>
-    1. <a href="FAQ#svg">Saving as a vector image</a>
-    1. <a href="FAQ#browser">Browser quirks</a>
-    1. <a href="FAQ#problem">My data didn't display!?!</a>
-    1. <a href="FAQ#serverClient">Is my data being uploaded to a server?</a>
-    1. <a href="FAQ#bug">I've found a bug!</a>
+    1. <a href="FAQ#screenshots">Saving a (vector) screenshot</a>
+    1. <a href="FAQ#bugs--browser-quirks">Bugs & Browser quirks</a>
+    1. <a href="FAQ#is-my-data-being-uploaded-to-a-server">Is my data being uploaded to a server?</a>
     1. <a href="FAQ#licence">Licence</a>
 
 1. <a href="Changelog">Changelog & Roadmap </a>
