@@ -1,7 +1,7 @@
 Phandango is designed around displaying a phylogeny (tree) linked to metadata and/or genomic data such as recombination blocks or pan-genome content. These files are displayed in the app when the appropriate files are dragged onto the browser (or one of the examples is loaded from the app). Note that in nearly all cases a tree is essential!
 
 
-### [Panel Layout](#panellayout)
+## [Panel Layout](#panellayout)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/panels.png|alt=panels]]
 
 The layout is designed to be flexible and display whatever data you provide (trees, metadata, genomic data - see below). We have attempted to display warnings for inappropriate combinations of data-types, for instance trying to display metadata without a phylogeny. If you would like to visualise geographical data, such as GPS co-ordinates then you may want to take a look at [microreact](http://www.microreact.org).
@@ -11,14 +11,14 @@ Panels can be resized by dragging the small grey circles at the edge of panels, 
 Alternatively one can change the panel sizes in the settings menu (accessed by pressing `s` or clicking the link at the top of the screen). Note: if the tree disappears, try right clicking in the tree panel and selecting `redraw original tree`.
 
 
-### [Phylogenetic tree](#tree)
+## [Phylogenetic tree](#tree)
 * You may zoom with a trackpad / mouse wheel, and by holding `control` or `command` you can zoom the tree in the horizontal direction only 
 * Drag the tree to move it
 * Right clicking brings up some general display options
 * Right clicking on a node allows you to redraw the subtree  
 Note: the tree is drawn using the [phylocanvas](http://phylocanvas.org/) library, developed at the [CGPS] (http://www.sanger.ac.uk/science/collaboration/centre-global-pathogen-surveillance-cgps).
 
-#### [Metadata](#metadata)
+## [Metadata](#metadata)
 * Metadata appears as coloured blocks in line with the associated taxa in the tree (so a tree is essential).
 * Hovering over blocks shows you the data for each block
 * Pressing `k` toggles a key
@@ -30,16 +30,16 @@ Note: the tree is drawn using the [phylocanvas](http://phylocanvas.org/) library
 This screenshot (available as an example within [phandango.net](http://www.phandango.net)), shows the power of displaying metadata next to a phylogeny - a ceftriaxone susceptible, but azithromycin resistant subclade is immediately identifiable. 
 Data taken from [Grad *et al.*, Lancet Indec Dis 2014](http://www.thelancet.com/journals/laninf/article/PIIS1473-3099%2813%2970693-5/abstract).
 
-### [Genome Annotation](#annotation)
+## [Genome Annotation](#annotation)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
 * The genome annotation panel shows both contigs and genes, which, when hovered over, display the available information.
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
 * If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). 
 
 
-#### [Genomic Data](#blocks)
+## [Genomic Data](#blocks)
 
-##### Recombination Blocks
+### Recombination Blocks
 Recombination regions are displayed as coloured blocks relative to the taxa involved (vertical axis) and the genomic region affected (horizontal axis). 
 * Because Gubbins provides some metadata with each block (number of SNPs e.t.c), hovering over Gubbins blocks displays this.
 * Gubbins blocks are coloured red if they are *ancestral*, i.e. occurred at a non-terminal node, and blue if they only affect one isolate, i.e. happened at the leaf.
@@ -47,17 +47,17 @@ Recombination regions are displayed as coloured blocks relative to the taxa invo
 * If Gubbins and BratNextGen data are loaded, as in the PMEN1 example, you may toggle between the different datasets via the settings menu of the key shortcuts *z*, *x*, *c* and *v*, as shown in the following gif. This toggles between Gubbins (*z*); Gubbins Per Taxa, i.e. every event occurs at the leaf similar to BRAT NextGen (*x*); BRAT NextGen (*c*) and a merge (*v*), where Gubbins-only regions are blue, BRAT NextGen-only regions are orange and green indicates regions inferred by both algorithms. 
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/toggleBlocks.gif|alt=zxcv]]
 
-##### Pan-Genome output
+### Pan-Genome output
 Pan-genome content is displayed as presence / absence blocks relative to an ordering of genes and contigs which appear in the Genome Annotation panel. Hovering over each block shows you the individual gene name. Note that the ordering of the genes is specific to the input, and should not be thought of as a true genome annotation!
 
-#### [Line graph](#lineGraph)
+## [Line graph](#lineGraph)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/lineGraph.png|alt=lineGraph]]
 The line graph displayed when genomic block data is loaded is flexible and aims to summarise the data in the above panel. * If recombination data is displayed, then a single filled in line (A, black) is shown which summarises the recombination profile over the loaded dataset. 
 * If you highlight a node (by selecting on the tree), then a second line (A, grey) appears which shows the recombination profile for the selected subclade.
 * If both Gubbins & BRAT datasets are loaded, two lines appear (B) which show the differing recombination profiles inferred by each.
 * For pan genome analysis, the filled in line (C, blue) shows the percentage of isolates carrying a gene at each position. When a sub-tree is selected, a second line appears (C, grey) showing the profile for that sub-tree (the percentage of isolates in the subtree).
 
-#### [GWAS results](#gwas)
+## [GWAS results](#gwas)
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/gwas.png|alt=gwas]]
 * If GWAS results are loaded then they replace the line graph
 * (A) shows GWAS results at a genome-wide level
