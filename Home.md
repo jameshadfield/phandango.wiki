@@ -5,8 +5,8 @@ Phandango is a fully interactive tool to allow visualisation of a phylogenetic t
 ***
 
 1. <a href="Panel Layout">Panel Layout</a>
-  1. <a href="Panel Layout#tree">Phylogeny</a>
-  1. <a href="Panel Layout#metadata">Metadata</a>
+    1. <a href="Panel Layout#tree">Phylogeny</a>
+   1. <a href="Panel Layout#metadata">Metadata</a>
   1. <a href="Panel Layout#annotation">Genome Annotation</a>
   1. <a href="Panel Layout#blocks">Recombination Blocks / Pan genome blocks</a>
   1. <a href="Panel Layout#lineGraph">Line graph</a>
