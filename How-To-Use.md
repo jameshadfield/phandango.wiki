@@ -35,8 +35,9 @@ Data taken from [Grad *et al.*, Lancet Indec Dis 2014](http://www.thelancet.com/
 * The genome annotation panel shows the linerised genome, with genes displayed as rectangles - hover over these to display the available information.
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
 * If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). Currently colours must be specified as integers following the format from [[https://www.sanger.ac.uk/science/tools/artemis|alt=Artemis]]:
+
 Integer | Colour | RGB equivalent
----------------------------------
+--------|--------|---------------
 0 | white | 255 255 255
 1 | dark grey | 100 100 100
 2 | red | 255 0 0
