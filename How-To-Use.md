@@ -36,8 +36,6 @@ Data taken from [Grad *et al.*, Lancet Indec Dis 2014](http://www.thelancet.com/
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
 * If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). Currently colours must be specified as integers following the format from [[https://www.sanger.ac.uk/science/tools/artemis|alt=Artemis]]:
 
-<center>
-
 Integer | Colour | RGB equivalent
 --------|--------|---------------
 0 | white | 255 255 255
@@ -58,8 +56,6 @@ Integer | Colour | RGB equivalent
 15 | mid red | 255 63 63
 16 | light red | 255 127 127
 17 | pink | 255 191 191
-
-</center>
 
 ## Genomic Data
 
