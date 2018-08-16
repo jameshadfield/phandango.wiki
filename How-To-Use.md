@@ -34,7 +34,7 @@ Data taken from [Grad *et al.*, Lancet Indec Dis 2014](http://www.thelancet.com/
 [[https://raw.githubusercontent.com/jameshadfield/phandangoExampleData/master/wikiImages/annotation.png|alt=annotation]]
 * The genome annotation panel shows the linerised genome, with genes displayed as rectangles - hover over these to display the available information.
 * If the data is from a pan-genome analysis (Left Hand Side of screenshot), the contigs and genes are inferred from the pan-genome content and, as such, the ordering may not be related to the genome order. 
-* If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). Currently colours must be specified as integers following the format from [Artemis](https://www.sanger.ac.uk/science/tools/artemis):
+* If the annotation is provided from a *gff* (Right Hand Side) then colours are taken from the gff (if provided). Currently colours must be specified as integers in the info/attribute column (column 9) of the gff file following the format "colour=int" or "color=int" using the colour designations defined for [Artemis](https://www.sanger.ac.uk/science/tools/artemis):
 
 Integer | Colour | RGB equivalent
 --------|--------|---------------
