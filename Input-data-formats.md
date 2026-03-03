@@ -1,1 +1,2 @@
-[kSNP4_tree_filtered_metadata.tsv](https://github.com/user-attachments/files/22005027/kSNP4_tree_filtered_metadata.tsv)
+[Galaxy4008-FASTTREE.nhx per phandango.txt](https://github.com/user-attachments/files/25711207/Galaxy4008-FASTTREE.nhx.per.phandango.txt)
+[ResfinderVFDBPlasmidfinder ITOL.xlsx](https://github.com/user-attachments/files/25711213/ResfinderVFDBPlasmidfinder.ITOL.xlsx)
